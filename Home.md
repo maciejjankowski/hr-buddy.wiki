@@ -6,6 +6,7 @@
 4. Ogólny opis systemu 
     1. Opis najważniejszych cech systemu 
 5. [[Makiety]]
+6. [[Dodatkowe ficzery]]
 
 Ma być system do rekrutacji, postawiony pod konkretną domeną np: ”rekrutacja.codecool.com”.
 
