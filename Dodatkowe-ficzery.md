@@ -1,3 +1,5 @@
+[[Home]]
+
 ! pełna responsywność i wygoda aplikowania życiorysami poprzez urządzenia desktopowe i mobilne,
 
 ! możliwość osadzania zdjęć oraz materiałów wideo w każdej części serwisu (w ogłoszeniu, w aplikacji): a) przez youtube (kanał dopiero powstanie) LUB 2) bezpośrednio
