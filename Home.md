@@ -6,6 +6,7 @@
 4. Ogólny opis systemu 
     1. Opis najważniejszych cech systemu 
 5. [[Makiety]]
+
 Ma być system do rekrutacji, postawiony pod konkretną domeną np: ”rekrutacja.codecool.com”.
 
 - Wyświatlanie ofert pracy przez kandydata 
